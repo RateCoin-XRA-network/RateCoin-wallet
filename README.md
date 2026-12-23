@@ -36,7 +36,7 @@ What sets Ratecoin apart from a generic coin wallet is that staking on this chai
 
 The current release is v2.0.0.5, published with one file per system: a Windows installer, a macOS disk image and a 64-bit Linux archive. Every file has a published SHA-256 value on this page and on the release page.
 
-## Everyday tasks in Ratecoin Wallet
+## Everyday tasks in Ratecoin Wallet.
 
 - **Install and update.** Pick the build for your system and follow the [Ratecoin Wallet download guide](https://github.com/RateCoin-XRA-network/RateCoin-wallet-guides/blob/HEAD/ratecoin-wallet-download-official.md), then move your existing wallet forward with the [Ratecoin Wallet update guide](https://github.com/RateCoin-XRA-network/RateCoin-wallet-guides/blob/HEAD/ratecoin-wallet-update-guide.md).
 - **Protect the keys.** Choose a passphrase on first start with the [Ratecoin Wallet passphrase guide](https://github.com/RateCoin-XRA-network/RateCoin-wallet-guides/blob/HEAD/ratecoin-wallet-set-passphrase.md) and keep an off-machine copy with the [Ratecoin Wallet wallet.dat backup guide](https://github.com/RateCoin-XRA-network/RateCoin-wallet-guides/blob/HEAD/ratecoin-wallet-backup-wallet-dat.md).
